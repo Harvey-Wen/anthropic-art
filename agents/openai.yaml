@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anthropic Art"
+  short_description: "Create original hand-drawn conceptual illustrations"
+  default_prompt: "Use $anthropic-art to create an original hand-drawn conceptual illustration about my topic."
